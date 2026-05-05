@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+    <body>
+        <header>
+        <nav>
+                <a href="index.html">Inicio</a>
+                <a href="galeria.html">Galería</a>
+                <a href="presupuesto.html">Presupuesto</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </header>
+    <form id="formulario">
+
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="text" id="apellidos" placeholder="Apellidos">
+    <input type="text" id="telefono" placeholder="Teléfono">
+    <input type="email" id="email" placeholder="Email">
+
+    <select id="producto">
+    <option value="500">Web básica</option>
+    <option value="1000">Web avanzada</option>
+    <option value="1500">Tienda online</option>
+    </select>
+
+    <input type="number" id="plazo" placeholder="Meses">
+
+    <label><input type="checkbox" class="extra" value="100"> SEO</label>
+    <label><input type="checkbox" class="extra" value="200"> Marketing</label>
+
+    <h3>Total: <span id="total">0</span> €</h3>
+
+    <label><input type="checkbox" id="condiciones"> Acepto condiciones</label>
+
+    <button type="submit">Enviar</button>
+
+    </form>
+
+    <script src="js/presupuesto.js"></script>
+    </body>
+</html>
